@@ -1,0 +1,17 @@
+{
+  "name": "rabbitmq-mastery",
+  "version": "1.0.0",
+  "description": "RabbitMQ from scratch to advanced — interview-ready projects",
+  "type": "commonjs",
+  "scripts": {
+    "install:all": "npm install"
+  },
+  "dependencies": {
+    "amqplib": "^0.10.4",
+    "uuid": "^9.0.1",
+    "dotenv": "^16.4.5"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.0"
+  }
+}
